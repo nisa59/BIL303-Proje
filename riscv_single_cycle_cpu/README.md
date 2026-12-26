@@ -2,7 +2,7 @@
 
 BIL 303 dönem sonu projesi.
 
-**EDA Playground bağlantısı:** BURAYA_SHARE_LINK_YAPISTIR
+**EDA Playground bağlantısı:**[ BURAYA_SHARE_LINK_YAPISTIR](https://edaplayground.com/x/Uy5w)
 
 ## Dosyalar
 
